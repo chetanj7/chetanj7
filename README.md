@@ -1,16 +1,24 @@
-## Hi there 👋
+👋 Hey, I'm Chetan
 
-<!--
-**chetanj7/chetanj7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Full Stack Developer focused on building real-world web applications and leveling up fast.
+Currently in a deep learning phase with a strong focus on execution over theory.
 
-Here are some ideas to get you started:
+Learning full stack development (frontend + backend)
+Building projects to sharpen real-world skills
+Improving problem-solving and development speed
+Exploring how to turn skills into income (freelance/startup)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tools
+
+HTML, CSS, JavaScript
+React (learning)
+Node.js (learning)
+Git & GitHub
+VS Code
+
+📬Reach Me
+
+Email: chetanjoshix416@gmail.com
+
+GitHub: https://github.com/chetanj7
+
