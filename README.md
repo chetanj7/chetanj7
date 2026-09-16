@@ -15,10 +15,3 @@ React (learning)
 Node.js (learning)
 Git & GitHub
 VS Code
-
-📬Reach Me
-
-Email: chetanjoshix416@gmail.com
-
-GitHub: https://github.com/chetanj7
-
